@@ -1,0 +1,16 @@
+{
+  "name": "patch",
+  "version": "0.0.1",
+  "description": "A custom Slack mod designed for Hack Club",
+  "main": "src/main.js",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "bun scripts/build.js",
+    "start": "bun scripts/build.js --watch"
+  },
+  "devDependencies": {
+    "electron": "44.4.5",
+    "electronmon": "^2.0.4"
+  }
+}
